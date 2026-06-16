@@ -18,4 +18,4 @@ def test_divide():
 
 def test_greet():
     assert greet("Alice") == "Hello, Alice!"
-    assert greet("Bob") == "Hello, Bob!"
+    assert greet("Bob") == "Hello, Bob!"def test_bad(): assert 1 == 2
